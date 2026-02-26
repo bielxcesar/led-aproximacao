@@ -1,0 +1,16 @@
+Sensor de Proximidade com LEDs:
+
+a. Use um sensor de proximidade infravermelho ou ultrassônico para detectar objetos.
+
+b. Configure LEDs para acender progressivamente à medida que o objeto se aproxima.
+
+c. Adicione um relé para acionar outro dispositivo, como um motor.
+
+Ativaçao:
+Requisito A (Sensor de Proximidade): O sensor foi simulado com sucesso através do evento mousemove e do cálculo matemático da distância euclidiana entre o mouse e o centro do LED.
+
+Requisito B (LEDs Progressivos): A progressividade foi aplicada alterando dinamicamente a boxShadow e o background do LED no arquivo script.js, fazendo com que o brilho aumente conforme a distância diminui.
+
+Requisito C (Relé e Motor): Você adicionou a lógica de controle onde, ao atingir a proximidade mínima (distância < 60), o sistema simula o disparo de um relé que ativa o motor (animação visual), integrando o acionamento de um dispositivo externo.
+
+Funcionalidade Adicional: O botão de alternância (toggle) garante o controle total do sistema, permitindo desativar tanto o sensor quanto o relé por segurança, simulando um interruptor geral.

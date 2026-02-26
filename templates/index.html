@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LED Sensor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div id="container">
+        <div id="led"></div>
+        <div class="circle zona1"></div>
+        <div class="circle zona2"></div>
+        <div class="circle zona3"></div>
+        <div class="circle zona4"></div>
+        <button id="toggle">Desativar Sensor</button>
+    </div>
+    <div id="status-rele">Relé: <span id="rele-info">DESLIGADO</span></div>
+    <div id="motor-container">
+        <div id="motor-helice"></div>
+        <p>Motor</p>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
